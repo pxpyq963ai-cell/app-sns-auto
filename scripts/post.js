@@ -21,9 +21,12 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
     const at = new Date(p.at).getTime(); const now = Date.now();
     if (at - now > EARLY_MS || now - at > LATE_MS) continue;
     const rec = log[id] || (log[id] = {});
+    // TKの決定（2026-11-29）：Instagramはしばらく休止。再開するときは PAUSED から外す
+    const PAUSED = ['instagram'];
     const KEYS = { x: X.ready(), threads: TH.ready(), instagram: IG.ready() };
+    for (const k of PAUSED) KEYS[k] = false;
     const todo = ['x', 'threads', 'instagram'].filter(k => p[k] && !(rec[k] && rec[k].ids));
-    for (const k of todo.filter(k => !KEYS[k])) console.log(`- ${id} ${k} は鍵が未登録のため飛ばします`);
+    for (const k of todo.filter(k => !KEYS[k])) console.log(`- ${id} ${k} は${PAUSED.includes(k) ? '休止中' : '鍵が未登録'}のため飛ばします`);
     if (!todo.some(k => KEYS[k])) continue;
     const ng = findNG(p.x && p.x.text, p.x && p.x.reply, p.threads && p.threads.text, p.threads && p.threads.reply, p.instagram && p.instagram.caption);
     if (ng.length) { rec.blocked = `禁止語: ${ng.join(',')}`; console.log(`× ${id} 禁止語のため中止: ${ng}`); failed = true; continue; }
