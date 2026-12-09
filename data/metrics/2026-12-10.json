@@ -1,0 +1,459 @@
+{
+  "collected_at": "2026-12-09T16:18:33.511Z",
+  "x": [
+    {
+      "post": "2026-12-03_0700_xA",
+      "id": "2128247851108978770",
+      "created_at": "2026-12-02T22:00:03.000Z",
+      "bookmark_count": 0,
+      "impression_count": 69,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    {
+      "post": "2026-12-03_1200_xB",
+      "id": "2128323347381420343",
+      "created_at": "2026-12-03T03:00:03.000Z",
+      "bookmark_count": 0,
+      "impression_count": 64,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    {
+      "post": "2026-12-03_2100_xC",
+      "id": "2128459243007185396",
+      "created_at": "2026-12-03T12:00:03.000Z",
+      "bookmark_count": 0,
+      "impression_count": 62,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    {
+      "post": "2026-12-04_0700_xA",
+      "id": "2128610236353134828",
+      "created_at": "2026-12-03T22:00:02.000Z",
+      "bookmark_count": 0,
+      "impression_count": 74,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    {
+      "post": "2026-12-04_1200_xB",
+      "id": "2128685737633632386",
+      "created_at": "2026-12-04T03:00:03.000Z",
+      "bookmark_count": 0,
+      "impression_count": 58,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    {
+      "post": "2026-12-04_2100_xC",
+      "id": "2128821638208594282",
+      "created_at": "2026-12-04T12:00:04.000Z",
+      "bookmark_count": 0,
+      "impression_count": 29,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    {
+      "post": "2026-12-05_0700_xA",
+      "id": "2128972634436075885",
+      "created_at": "2026-12-04T22:00:05.000Z",
+      "bookmark_count": 0,
+      "impression_count": 69,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    {
+      "post": "2026-12-05_1200_xB",
+      "id": "2129048130792587649",
+      "created_at": "2026-12-05T03:00:04.000Z",
+      "bookmark_count": 0,
+      "impression_count": 59,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    {
+      "post": "2026-12-05_2100_xC",
+      "id": "2129184026204176591",
+      "created_at": "2026-12-05T12:00:04.000Z",
+      "bookmark_count": 0,
+      "impression_count": 71,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    {
+      "post": "2026-12-06_0700_xA",
+      "id": "2129335023635509707",
+      "created_at": "2026-12-05T22:00:05.000Z",
+      "bookmark_count": 0,
+      "impression_count": 58,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    {
+      "post": "2026-12-06_1200_xB",
+      "id": "2129410521141039110",
+      "created_at": "2026-12-06T03:00:05.000Z",
+      "bookmark_count": 0,
+      "impression_count": 52,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    {
+      "post": "2026-12-06_2100_xC",
+      "id": "2129546405438242922",
+      "created_at": "2026-12-06T12:00:02.000Z",
+      "bookmark_count": 0,
+      "impression_count": 53,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    {
+      "post": "2026-12-07_0700_xA",
+      "id": "2129697409911427096",
+      "created_at": "2026-12-06T22:00:05.000Z",
+      "bookmark_count": 0,
+      "impression_count": 58,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    {
+      "post": "2026-12-07_1200_xB",
+      "id": "2129772908515856649",
+      "created_at": "2026-12-07T03:00:05.000Z",
+      "bookmark_count": 0,
+      "impression_count": 48,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    {
+      "post": "2026-12-07_2100_xC",
+      "id": "2129908793840656674",
+      "created_at": "2026-12-07T12:00:02.000Z",
+      "bookmark_count": 0,
+      "impression_count": 85,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    {
+      "post": "2026-12-08_0700_xA",
+      "id": "2130059798079001021",
+      "created_at": "2026-12-07T22:00:05.000Z",
+      "bookmark_count": 0,
+      "impression_count": 22,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    {
+      "post": "2026-12-08_1200_xB",
+      "id": "2130135294808830281",
+      "created_at": "2026-12-08T03:00:04.000Z",
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    {
+      "post": "2026-12-08_2100_xC",
+      "id": "2130271191306756357",
+      "created_at": "2026-12-08T12:00:05.000Z",
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    {
+      "post": "2026-12-09_0700_xA",
+      "id": "2130422177614967181",
+      "created_at": "2026-12-08T22:00:03.000Z",
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    {
+      "post": "2026-12-09_1200_xB",
+      "id": "2130497683047756005",
+      "created_at": "2026-12-09T03:00:05.000Z",
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    {
+      "post": "2026-12-09_2100_xC",
+      "id": "2130633569139872164",
+      "created_at": "2026-12-09T12:00:02.000Z",
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    }
+  ],
+  "threads": {
+    "account": {
+      "followers_count": 0
+    },
+    "posts": [
+      {
+        "post": "2026-12-03_0700_xA",
+        "id": "17895332028458916",
+        "views": 0,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-03_1200_xB",
+        "id": "18146565256628589",
+        "views": 2,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-03_2100_xC",
+        "id": "18349063669261469",
+        "views": 1,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-04_0700_xA",
+        "id": "18084117437463327",
+        "views": 1,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-04_1200_xB",
+        "id": "17919538947516095",
+        "views": 1,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-04_2100_xC",
+        "id": "17960609343292772",
+        "views": 0,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-05_0700_xA",
+        "id": "18477949738191454",
+        "views": 1,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-05_1200_xB",
+        "id": "17913307119326175",
+        "views": 1,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-05_2100_xC",
+        "id": "18117226760154990",
+        "views": 0,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-06_0700_xA",
+        "id": "18152527882560463",
+        "views": 0,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-06_1200_xB",
+        "id": "17999428487842162",
+        "views": 0,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-06_2100_xC",
+        "id": "18124250344984954",
+        "views": 7,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-07_0700_xA",
+        "id": "17967332310027393",
+        "views": 0,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-07_1200_xB",
+        "id": "17876215422640790",
+        "views": 1,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-07_2100_xC",
+        "id": "18137781451792104",
+        "views": 0,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-08_0700_xA",
+        "id": "18138608851759305",
+        "views": 0,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-08_1200_xB",
+        "id": "18131562901668057",
+        "views": 0,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-08_2100_xC",
+        "id": "17998297731020174",
+        "views": 1,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-09_0700_xA",
+        "id": "18120359633329393",
+        "views": 0,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-09_1200_xB",
+        "id": "18151404223568617",
+        "views": 0,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-09_2100_xC",
+        "id": "18361031005269003",
+        "views": 0,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      }
+    ]
+  },
+  "instagram": {
+    "account": {
+      "error": "IG GET /me 400: {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"Ag8oZcdZ6NOa8AOTuzXSK9T\"}}"
+    },
+    "posts": []
+  }
+}
