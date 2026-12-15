@@ -1,28 +1,6 @@
 {
-  "collected_at": "2026-12-14T16:18:45.499Z",
+  "collected_at": "2026-12-15T11:57:08.591Z",
   "x": [
-    {
-      "post": "2026-12-08_0700_xA",
-      "id": "2130059798079001021",
-      "created_at": "2026-12-07T22:00:05.000Z",
-      "bookmark_count": 0,
-      "impression_count": 22,
-      "like_count": 0,
-      "quote_count": 0,
-      "reply_count": 1,
-      "retweet_count": 0
-    },
-    {
-      "post": "2026-12-08_1200_xB",
-      "id": "2130135294808830281",
-      "created_at": "2026-12-08T03:00:04.000Z",
-      "bookmark_count": 0,
-      "impression_count": 1,
-      "like_count": 0,
-      "quote_count": 0,
-      "reply_count": 1,
-      "retweet_count": 0
-    },
     {
       "post": "2026-12-08_2100_xC",
       "id": "2130271191306756357",
@@ -160,7 +138,7 @@
       "id": "2131720732900307114",
       "created_at": "2026-12-12T12:00:02.000Z",
       "bookmark_count": 0,
-      "impression_count": 3,
+      "impression_count": 4,
       "like_count": 0,
       "quote_count": 0,
       "reply_count": 1,
@@ -182,7 +160,7 @@
       "id": "2131947225735692329",
       "created_at": "2026-12-13T03:00:02.000Z",
       "bookmark_count": 0,
-      "impression_count": 4,
+      "impression_count": 8,
       "like_count": 0,
       "quote_count": 0,
       "reply_count": 1,
@@ -209,6 +187,17 @@
       "quote_count": 0,
       "reply_count": 1,
       "retweet_count": 0
+    },
+    {
+      "post": "2026-12-15_0700_xA",
+      "id": "2132596515373768794",
+      "created_at": "2026-12-14T22:00:05.000Z",
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
     }
   ],
   "threads": {
@@ -216,26 +205,6 @@
       "followers_count": 0
     },
     "posts": [
-      {
-        "post": "2026-12-08_0700_xA",
-        "id": "18138608851759305",
-        "views": 0,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
-      {
-        "post": "2026-12-08_1200_xB",
-        "id": "18131562901668057",
-        "views": 0,
-        "likes": 0,
-        "replies": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "shares": 0
-      },
       {
         "post": "2026-12-08_2100_xC",
         "id": "17998297731020174",
@@ -409,7 +378,7 @@
       {
         "post": "2026-12-14_1200_xB",
         "id": "17959249860317797",
-        "views": 1,
+        "views": 2,
         "likes": 0,
         "replies": 1,
         "reposts": 0,
@@ -425,12 +394,32 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 0
+      },
+      {
+        "post": "2026-12-15_0700_xA",
+        "id": "17987005140068637",
+        "views": 0,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-15_1200_xB",
+        "id": "18045432086833091",
+        "views": 0,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
       }
     ]
   },
   "instagram": {
     "account": {
-      "error": "IG GET /me 400: {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"ACogMA55SAP2419tLuFBXw0\"}}"
+      "error": "IG GET /me 400: {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A51zono6je4CNwkHjQ5gPXM\"}}"
     },
     "posts": []
   }
