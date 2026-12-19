@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-19T16:22:30.191Z",
+  "collected_at": "2026-12-19T19:03:06.596Z",
   "x": [
     {
       "post": "2026-12-13_0700_xA",
@@ -320,7 +320,7 @@
   },
   "instagram": {
     "account": {
-      "error": "IG GET /me 400: {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AnWc1mDGt2FLtYhSA-UAh9w\"}}"
+      "error": "IG GET /me 400: {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AyS922PlVDClRG88MSF3S_m\"}}"
     },
     "posts": []
   }
