@@ -1,0 +1,44 @@
+name: 未来の答え合わせ 投稿係
+on:
+  schedule:
+    # 毎時起きて予定を見る。GitHubの予定実行は数時間遅れるので、投稿の15時間前から早めに起きて待つ
+    - cron: '23 * * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'post＝予定どおり動かす ／ check＝どのアカウントの鍵か確かめるだけ（投稿しない）'
+        type: choice
+        options: [post, check]
+        default: post
+permissions:
+  contents: write   # 投稿記録の保存
+  actions: write    # 待ち時間が長いとき、次の実行に引き継ぐ
+concurrency: { group: mirai-post, cancel-in-progress: false }
+jobs:
+  post:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, sparse-checkout: "mirai\nlib" }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: 予定を見て、時刻になったら投稿する
+        env:
+          MODE: ${{ inputs.mode || 'post' }}
+          GH_TOKEN: ${{ github.token }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+        run: node mirai/post.js "$MODE"
+      - name: 記録を保存
+        if: always()
+        run: |
+          git config user.name "sns-auto-bot"; git config user.email "actions@users.noreply.github.com"
+          git add mirai/posted.json
+          if git diff --cached --quiet; then echo "変更なし"; exit 0; fi
+          git commit -m "未来の答え合わせ 投稿記録 $(date -u +%FT%TZ)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 10; done
+          echo "記録を保存できませんでした"; exit 1
